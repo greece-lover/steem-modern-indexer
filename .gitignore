@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Node (in case code is added later)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Python (in case)
+__pycache__/
+*.pyc
+.venv/
+venv/
